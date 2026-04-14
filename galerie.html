@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Galerie | Rosé Rouge</title>
+    <meta charset="UTF-8">
+    
+    <style type="text/css">
+        /* --- SOCLE COMMUN (Identique aux autres pages) --- */
+        body {
+            background-color: #0f0f0f;
+            color: #c5a059;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* --- EN-TÊTE --- */
+        header {
+            padding: 50px 0;
+            background-image: linear-gradient(to bottom, #1a0505, #0f0f0f);
+            border-bottom: 1px solid #c5a059;
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            letter-spacing: 10px;
+            font-weight: normal;
+            text-transform: uppercase;
+        }
+
+/* --- NAVIGATION UNIFIÉE --- */
+        nav {
+            margin-top: 30px;
+            padding: 20px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            /* C'est ici que la magie opère pour la cohérence : */
+            width: 90%; 
+            max-width: 1000px; /* Empêche que ce soit trop large sur grand écran */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            /* Espacement fixe et identique pour toutes les pages */
+            margin: 0 15px; 
+            font-size: 0.85em; /* Légèrement réduit pour être sûr que tout rentre sur une ligne */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s;
+            display: inline-block; /* Assure la stabilité des marges */
+        }
+
+        nav a:hover {
+            color: #c5a059;
+        }
+        
+        nav a.actif {
+            color: #c5a059;
+            border-bottom: 1px solid #c5a059;
+            padding-bottom: 5px;
+        }
+
+        /* --- CONTENU --- */
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            padding: 50px 0;
+        }
+
+        h2 {
+            font-size: 2em;
+            color: #fff;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-weight: normal;
+            display: inline-block;
+            border-bottom: 2px solid #c5a059;
+            padding-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 2;
+            color: #aaa;
+            width: 70%;
+            margin: 0 auto 50px auto;
+        }
+
+        /* --- GRILLE GALERIE --- */
+        .grille-photos {
+            /* Permet de centrer les blocs inline-block */
+            font-size: 0; /* Astuce pour supprimer les espaces blancs indésirables entre les blocs */
+        }
+
+        .cadre-photo {
+            display: inline-block;
+            width: 28%; /* 3 photos par ligne environ */
+            margin: 20px; /* Espace autour de chaque cadre */
+            vertical-align: top;
+            background-color: #1a1a1a;
+            padding: 15px;
+            border: 1px solid #c5a059;
+            box-shadow: 0 0 15px rgba(0,0,0,0.8);
+            
+            /* Rétablit la taille de police pour la légende */
+            font-size: 1rem; 
+            transition: transform 0.3s; /* Petite animation au survol */
+        }
+
+        /* Effet "Luxe" : léger zoom quand on passe la souris */
+        .cadre-photo:hover {
+            transform: scale(1.02);
+            border-color: #fff;
+        }
+
+        .cadre-photo img {
+            width: 100%;
+            height: 250px; /* On force une hauteur identique pour l'harmonie */
+            object-fit: cover; /* L'image remplit le cadre sans être déformée */
+            display: block;
+            border: 1px solid #333;
+        }
+
+        .legende {
+            margin-top: 15px;
+            font-style: italic;
+            color: #c5a059;
+            font-size: 0.9em;
+            font-family: "Times New Roman", serif;
+        }
+
+        /* --- PIED DE PAGE --- */
+        footer {
+            margin-top: 80px;
+            background-color: #050505;
+            padding: 60px 0;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <H1>ROSÉ ROUGE</H1>
+        <div style="font-style:italic; color:#666; margin-top:10px;">Le Mourillon, Toulon</div>
+<nav>
+    <A HREF="index.html">ACCUEIL</A>
+    <A HREF="philosophie.html">NOTRE MAISON</A>
+    <A HREF="carte.html">LA CARTE</A>
+    <A HREF="galerie.html" class="actif">GALERIE</A>
+    <A HREF="contact.html">NOUS TROUVER</A>
+</nav>
+    </header>
+
+    <div class="container">
+        
+        <H2>L'ATMOSPHÈRE</H2>
+        <P>
+            Des pierres séculaires aux reflets rubis de nos carafes, chaque détail a été pensé pour 
+            le plaisir des yeux. Imprégnez-vous de l'esprit Rosé Rouge avant même votre arrivée.
+        </P>
+
+        <div class="grille-photos">
+            
+            <div class="cadre-photo">
+                <img src="gal1.png" alt="Entrée de la cave">
+                <div class="legende">L'Entrée Principale</div>
+            </div>
+
+            <div class="cadre-photo">
+                <img src="gal2.png" alt="Détail bouteilles">
+                <div class="legende">Trésors en Cave</div>
+            </div>
+
+            <div class="cadre-photo">
+                <img src="gal3.png" alt="Dégustation verre">
+                <div class="legende">L'Art de la Dégustation</div>
+            </div>
+
+            <div class="cadre-photo">
+                <img src="gal4.png" alt="Planche fromages">
+                <div class="legende">Accords Mets & Vins</div>
+            </div>
+
+            <div class="cadre-photo">
+                <img src="gal5.png" alt="Soirée ambiance">
+                <div class="legende">Ambiance Nocturne</div>
+            </div>
+
+            <div class="cadre-photo">
+                <img src="gal6.png" alt="Architecture">
+                <div class="legende">Nos Voûtes</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <H3 style="color:#c5a059; border:none; margin:0;">ROSÉ ROUGE</H3>
+        <div style="font-size: 2em; margin: 20px 0;">📷</div>
+        <P style="font-size: 0.9em;">Suivez-nous sur Instagram @RoseRougeToulon</P>
+        <br>
+        <a href="index.html" style="color: #666; text-decoration: none; border-bottom: 1px dotted #666;">Retour à l'accueil</a>
+    </footer>
+
+</body>
+</html>

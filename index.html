@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rosé Rouge | L'Excellence à Toulon</title>
+    <meta charset="UTF-8">
+    
+    <style type="text/css">
+        /* --- SOCLE COMMUN --- */
+        body {
+            background-color: #0f0f0f;
+            color: #c5a059;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* --- EN-TÊTE --- */
+        header {
+            padding: 50px 0 30px 0;
+            background-image: linear-gradient(to bottom, #1a0505, #0f0f0f);
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            letter-spacing: 10px;
+            font-weight: normal;
+            text-transform: uppercase;
+        }
+
+        /* --- NAVIGATION (Corrigée avec la ligne du bas) --- */
+        nav {
+            margin-top: 30px;
+            padding: 20px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333; /* La ligne est de retour ! */
+            width: 90%;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #c5a059;
+        }
+
+        /* Classe pour l'onglet actif */
+        nav a.actif {
+            color: #c5a059;
+            border-bottom: 1px solid #c5a059;
+            padding-bottom: 5px;
+        }
+
+        /* --- HERO IMAGE --- */
+        .hero-container {
+            width: 100%;
+            height: 60vh; 
+            overflow: hidden;
+            /* J'ai retiré le border-top ici car le nav a déjà son border-bottom */
+            border-bottom: 3px solid #c5a059; 
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            object-position: center center;
+        }
+
+        /* --- CONTENU --- */
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            padding: 20px 0 50px 0; 
+        }
+
+        h2 {
+            font-size: 2em;
+            color: #fff;
+            margin-top: 60px;
+            margin-bottom: 30px;
+            font-weight: normal;
+            display: inline-block;
+            border-bottom: 2px solid #c5a059;
+            padding-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 2;
+            color: #aaa;
+            width: 70%;
+            margin: 0 auto;
+        }
+
+        /* --- GALERIE PHOTOS --- */
+        .galerie { margin-top: 40px; }
+        .cadre-photo {
+            display: inline-block; 
+            width: 28%;
+            margin: 20px;
+            vertical-align: top;
+            background-color: #1a1a1a;
+            padding: 15px;
+            border: 1px solid #c5a059;
+            box-shadow: 0 0 15px rgba(0,0,0,0.8);
+        }
+        .cadre-photo img { width: 100%; height: auto; display: block; border: 1px solid #333; }
+        .legende { margin-top: 15px; font-style: italic; color: #c5a059; font-size: 0.9em; }
+
+        /* --- TABLEAU --- */
+        table { margin: 40px auto; width: 80%; border-collapse: collapse; border: 1px solid #333; }
+        th { padding: 20px; background-color: #1a0505; color: #c5a059; font-weight: normal; letter-spacing: 2px; border-bottom: 1px solid #c5a059; text-align: center; }
+        td { padding: 20px; border-bottom: 1px solid #222; color: #ddd; text-align: center; }
+
+        /* --- PIED DE PAGE --- */
+        footer { margin-top: 80px; background-color: #050505; padding: 60px 0; border-top: 1px solid #333; }
+        .btn-contact { display: inline-block; margin-top: 20px; padding: 15px 40px; border: 1px solid #c5a059; color: #c5a059; text-decoration: none; text-transform: uppercase; font-size: 0.9em; letter-spacing: 2px; }
+        .btn-contact:hover { background-color: #c5a059; color: #000; }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <H1>ROSÉ ROUGE</H1>
+        <div style="font-style:italic; color:#666; margin-top:10px;">Le Mourillon, Toulon</div>
+        
+        <nav>
+            <A HREF="index.html" class="actif">ACCUEIL</A>
+            <A HREF="philosophie.html">NOTRE MAISON</A>
+            <A HREF="carte.html">LA CARTE</A>
+            <A HREF="galerie.html">GALERIE</A>
+            <A HREF="contact.html">NOUS TROUVER</A>
+        </nav>
+    </header>
+
+    <div class="hero-container">
+        <img src="accueil-hero.png" alt="Vignes et Château au coucher du soleil" class="hero-image">
+    </div>
+
+    <div class="container">
+        
+        <div id="intro">
+            <H2>L'ART DU VIN</H2>
+            <P>
+                <span style="font-size: 3em; line-height: 0.5; vertical-align:middle; color:#c5a059;">❝</span><br>
+                Nous croyons que le vin est une poésie en bouteille. 
+                Dans notre écrin du Mourillon, nous cultivons l'élégance, le silence et la dégustation.
+                Chaque cru est une histoire que nous souhaitons vous raconter.
+            </P>
+        </div>
+
+        <div id="galerie">
+            <H2>IMMERSION</H2>
+            <P>Un lieu hors du temps, pensé pour vos sens.</P>
+            <div class="galerie">
+                <div class="cadre-photo">
+                    <img src="cave.png" alt="Cave voûtée"><div class="legende">Nos Voûtes Historiques</div>
+                </div>
+                <div class="cadre-photo">
+                    <img src="degustation.jpg" alt="Dégustation"><div class="legende">Salon Privé</div>
+                </div>
+                <div class="cadre-photo">
+                    <img src="bouteille.jpg" alt="Bouteille de prestige"><div class="legende">Millésimes Rares</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="carte">
+            <H2>SÉLECTION DU MOMENT</H2>
+            <table>
+                <thead>
+                    <tr><th>DOMAINE</th><th>APPELLATION</th><th>MILLÉSIME</th><th>PRIX</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Château Simone</td><td>Palette (Blanc)</td><td>2019</td><td>65 €</td></tr>
+                    <tr><td>Domaine de Terrebrune</td><td>Bandol (Rosé)</td><td>2022</td><td>32 €</td></tr>
+                    <tr><td>Château Margaux</td><td>Premier Grand Cru Classé</td><td>2015</td><td>850 €</td></tr>
+                    <tr><td>Domaine Ott</td><td>Clos Mireille</td><td>2023</td><td>45 €</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <H3 style="color:#c5a059; border:none; margin:0;">ROSÉ ROUGE</H3>
+        <P style="margin-bottom: 30px;">42 Boulevard du Mourillon, 83000 Toulon</P>
+        <div style="width: 100%; text-align: center;">
+            <iframe src="https://maps.google.com/maps?q=Le+Mourillon,+Toulon&t=&z=15&ie=UTF8&iwloc=&output=embed" width="800" height="300" style="border:1px solid #333; max-width: 90%;" allowfullscreen></iframe>
+        </div>
+        <br><br>
+        <A HREF="mailto:reservation@roserouge.fr" class="btn-contact">RÉSERVER UNE TABLE</A>
+    </footer>
+
+</body>
+</html>

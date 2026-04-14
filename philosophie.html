@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notre Maison | Rosé Rouge</title>
+    <meta charset="UTF-8">
+    
+    <style type="text/css">
+        /* --- SOCLE COMMUN (Identique à l'accueil) --- */
+        body {
+            background-color: #0f0f0f; /* Noir profond */
+            color: #c5a059; /* Doré */
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            margin: 0;
+            padding: 0;
+            text-align: center; /* Tout centré */
+        }
+
+        /* --- EN-TÊTE --- */
+        header {
+            padding: 50px 0;
+            background-image: linear-gradient(to bottom, #1a0505, #0f0f0f);
+            border-bottom: 1px solid #c5a059;
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            letter-spacing: 10px;
+            font-weight: normal;
+            text-transform: uppercase;
+        }
+
+/* --- NAVIGATION UNIFIÉE --- */
+        nav {
+            margin-top: 30px;
+            padding: 20px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            /* C'est ici que la magie opère pour la cohérence : */
+            width: 90%; 
+            max-width: 1000px; /* Empêche que ce soit trop large sur grand écran */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            /* Espacement fixe et identique pour toutes les pages */
+            margin: 0 15px; 
+            font-size: 0.85em; /* Légèrement réduit pour être sûr que tout rentre sur une ligne */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s;
+            display: inline-block; /* Assure la stabilité des marges */
+        }
+
+        nav a:hover {
+            color: #c5a059;
+        }
+        
+        nav a.actif {
+            color: #c5a059;
+            border-bottom: 1px solid #c5a059;
+            padding-bottom: 5px;
+        }
+        
+        /* Style pour le lien actif (la page où on se trouve) */
+        nav a.actif {
+            color: #c5a059;
+            border-bottom: 1px solid #c5a059;
+            padding-bottom: 5px;
+        }
+
+        /* --- CONTENU --- */
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            padding: 50px 0;
+        }
+
+        h2 {
+            font-size: 2em;
+            color: #fff;
+            margin-top: 60px;
+            margin-bottom: 30px;
+            font-weight: normal;
+            display: inline-block;
+            border-bottom: 2px solid #c5a059;
+            padding-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 2;
+            color: #aaa;
+            width: 65%; /* Plus étroit pour la lecture narrative */
+            margin: 0 auto 30px auto;
+        }
+
+        /* --- SPÉCIFIQUE PAGE HISTOIRE --- */
+        
+        /* Cadre large pour la photo historique */
+        .cadre-photo-large {
+            display: inline-block;
+            width: 60%; /* Prend plus de place que les photos de galerie */
+            margin: 40px auto;
+            background-color: #1a1a1a;
+            padding: 20px;
+            border: 1px solid #c5a059;
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+        }
+
+        .cadre-photo-large img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 1px solid #333;
+        }
+
+        /* Signature manuscrite */
+        .signature {
+            font-family: "Brush Script MT", "Snell Roundhand", cursive;
+            font-size: 2.5em;
+            color: #c5a059;
+            margin-top: 50px;
+        }
+
+        /* --- PIED DE PAGE --- */
+        footer {
+            margin-top: 80px;
+            background-color: #050505;
+            padding: 60px 0;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <H1>ROSÉ ROUGE</H1>
+        <div style="font-style:italic; color:#666; margin-top:10px;">Le Mourillon, Toulon</div>
+   <nav>
+    <A HREF="index.html">ACCUEIL</A>
+    <A HREF="philosophie.html" class="actif">NOTRE MAISON</A>
+    <A HREF="carte.html">LA CARTE</A>
+    <A HREF="galerie.html">GALERIE</A>
+    <A HREF="contact.html">NOUS TROUVER</A>
+</nav>
+    </header>
+
+    <div class="container">
+        
+        <div>
+            <H2>LES ORIGINES</H2>
+            <P>
+                Tout a commencé par une passion commune pour la terre et le temps. 
+                Située dans le quartier historique du Mourillon, là où la brise marine rencontre l'effervescence toulonnaise, 
+                la cave <b>Rosé Rouge</b> n'est pas un simple commerce. C'est un sanctuaire.
+            </P>
+            <P>
+                Nous avons restauré ce lieu en conservant ses pierres d'origine, témoins silencieux 
+                des siècles passés, pour offrir à nos vins l'écrin de silence et de fraîcheur qu'ils méritent.
+            </P>
+        </div>
+
+        <div class="cadre-photo-large">
+            <img src="histoire.jpg" alt="L'histoire de la cave">
+        </div>
+
+        <div>
+            <H2>NOTRE AMBITION</H2>
+            <P>
+                Notre quête est celle de l'exception. Nous parcourons les domaines de France, des collines de Provence 
+                aux terres sacrées de Bourgogne, pour dénicher des flacons rares.
+            </P>
+            <P>
+                Chez Rosé Rouge, nous ne vendons pas simplement du vin. Nous transmettons un héritage, 
+                un savoir-faire et une certaine idée de l'élégance à la française. Nous souhaitons que chaque bouteille 
+                ouverte soit le prélude à un souvenir inoubliable.
+            </P>
+            
+            <div class="signature">
+                L'équipe Rosé Rouge
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <H3 style="color:#c5a059; border:none; margin:0;">ROSÉ ROUGE</H3>
+        <div style="font-size: 2em; margin: 20px 0;">🍇</div>
+        <P style="font-size: 0.9em;">L'abus d'alcool est dangereux pour la santé.</P>
+        <br>
+        <a href="index.html" style="color: #666; text-decoration: none; border-bottom: 1px dotted #666;">Retour à l'accueil</a>
+    </footer>
+
+</body>
+</html>

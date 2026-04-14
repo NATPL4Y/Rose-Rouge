@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>La Carte des Vins | Rosé Rouge</title>
+    <meta charset="UTF-8">
+    
+    <style type="text/css">
+        /* --- SOCLE COMMUN --- */
+        body {
+            background-color: #0f0f0f;
+            color: #c5a059;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* --- EN-TÊTE --- */
+        header {
+            padding: 50px 0;
+            background-image: linear-gradient(to bottom, #1a0505, #0f0f0f);
+            border-bottom: 1px solid #c5a059;
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            letter-spacing: 10px;
+            font-weight: normal;
+            text-transform: uppercase;
+        }
+
+/* --- NAVIGATION UNIFIÉE --- */
+        nav {
+            margin-top: 30px;
+            padding: 20px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            /* C'est ici que la magie opère pour la cohérence : */
+            width: 90%; 
+            max-width: 1000px; /* Empêche que ce soit trop large sur grand écran */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            /* Espacement fixe et identique pour toutes les pages */
+            margin: 0 15px; 
+            font-size: 0.85em; /* Légèrement réduit pour être sûr que tout rentre sur une ligne */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s;
+            display: inline-block; /* Assure la stabilité des marges */
+        }
+
+        nav a:hover {
+            color: #c5a059;
+        }
+        
+        nav a.actif {
+            color: #c5a059;
+            border-bottom: 1px solid #c5a059;
+            padding-bottom: 5px;
+        }
+        }
+
+        /* --- CONTENU --- */
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            padding: 50px 0;
+        }
+
+        h2 {
+            font-size: 2.5em; /* Titre de section plus gros pour la carte */
+            color: #fff;
+            margin-top: 60px;
+            margin-bottom: 30px;
+            font-weight: normal;
+            display: inline-block;
+            border-bottom: 2px solid #c5a059;
+            padding-bottom: 15px;
+        }
+
+        h3 {
+            color: #fff;
+            font-size: 1.5em;
+            margin-top: 50px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 2;
+            color: #aaa;
+            width: 70%;
+            margin: 0 auto 40px auto;
+        }
+
+        /* --- TABLEAUX DE LA CARTE --- */
+        table {
+            margin: 20px auto;
+            width: 80%;
+            border-collapse: collapse;
+            border: 1px solid #333;
+            margin-bottom: 60px; /* Espace entre les tableaux */
+        }
+
+        th {
+            padding: 15px;
+            background-color: #1a0505;
+            color: #c5a059;
+            font-weight: normal;
+            letter-spacing: 2px;
+            border-bottom: 1px solid #c5a059;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #222;
+            color: #ddd;
+            text-align: center;
+        }
+
+        /* Une classe pour mettre en valeur le millésime ou le prix */
+        .prix {
+            font-weight: bold;
+            color: #c5a059;
+        }
+
+        /* --- PIED DE PAGE --- */
+        footer {
+            margin-top: 80px;
+            background-color: #050505;
+            padding: 60px 0;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <H1>ROSÉ ROUGE</H1>
+        <div style="font-style:italic; color:#666; margin-top:10px;">Le Mourillon, Toulon</div>
+        <nav>
+            <A HREF="index.html">ACCUEIL</A>
+            <A HREF="philosophie.html">NOTRE MAISON</A>
+            <A HREF="carte.html" class="actif">LA CARTE</A>
+            <A HREF="galerie.html">GALERIE</A>
+            <A HREF="contact.html">NOUS TROUVER</A>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <H2>NOTRE COLLECTION</H2>
+        <P>
+            Une sélection rigoureuse des plus beaux terroirs. <br>
+            Nos vins sont conservés à température idéale dans nos caves voûtées.
+        </P>
+
+        <H3>~ LES ROSÉS DE PROVENCE ~</H3>
+        <table>
+            <thead>
+                <tr>
+                    <th>DOMAINE</th>
+                    <th>CUVÉE</th>
+                    <th>MILLÉSIME</th>
+                    <th>PRIX</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Domaine Tempier</td>
+                    <td>Bandol Classique</td>
+                    <td>2022</td>
+                    <td class="prix">28 €</td>
+                </tr>
+                <tr>
+                    <td>Château Minuty</td>
+                    <td>Rose et Or</td>
+                    <td>2023</td>
+                    <td class="prix">34 €</td>
+                </tr>
+                <tr>
+                    <td>Domaine Ott</td>
+                    <td>Clos Mireille</td>
+                    <td>2023</td>
+                    <td class="prix">45 €</td>
+                </tr>
+                <tr>
+                    <td>Château de Pibarnon</td>
+                    <td>Bandol</td>
+                    <td>2021</td>
+                    <td class="prix">38 €</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <H3>~ LES GRANDS ROUGES ~</H3>
+        <table>
+            <thead>
+                <tr>
+                    <th>RÉGION</th>
+                    <th>APPELLATION</th>
+                    <th>DOMAINE</th>
+                    <th>PRIX</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Bourgogne</td>
+                    <td>Pommard 1er Cru</td>
+                    <td>Domaine Parent</td>
+                    <td class="prix">85 €</td>
+                </tr>
+                <tr>
+                    <td>Bordeaux</td>
+                    <td>Margaux (Grand Cru)</td>
+                    <td>Château Margaux 2015</td>
+                    <td class="prix">850 €</td>
+                </tr>
+                <tr>
+                    <td>Vallée du Rhône</td>
+                    <td>Côte-Rôtie</td>
+                    <td>E. Guigal</td>
+                    <td class="prix">65 €</td>
+                </tr>
+                <tr>
+                    <td>Provence</td>
+                    <td>Bandol Rouge</td>
+                    <td>Domaine de Terrebrune</td>
+                    <td class="prix">42 €</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <H3>~ BLANCS & EFFERVESCENTS ~</H3>
+        <table>
+            <thead>
+                <tr>
+                    <th>TYPE</th>
+                    <th>DOMAINE</th>
+                    <th>DÉTAILS</th>
+                    <th>PRIX</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Blanc</td>
+                    <td>Château Simone</td>
+                    <td>Palette - Grand Blanc</td>
+                    <td class="prix">65 €</td>
+                </tr>
+                <tr>
+                    <td>Blanc</td>
+                    <td>Condrieu</td>
+                    <td>La Doriane</td>
+                    <td class="prix">95 €</td>
+                </tr>
+                <tr>
+                    <td>Champagne</td>
+                    <td>Ruinart</td>
+                    <td>Blanc de Blancs</td>
+                    <td class="prix">110 €</td>
+                </tr>
+                <tr>
+                    <td>Champagne</td>
+                    <td>Dom Pérignon</td>
+                    <td>Vintage 2012</td>
+                    <td class="prix">280 €</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <footer>
+        <H3 style="color:#c5a059; border:none; margin:0;">ROSÉ ROUGE</H3>
+        <div style="font-size: 2em; margin: 20px 0;">🍷</div>
+        <P style="font-size: 0.9em;">Prix nets en euros, service compris.</P>
+        <br>
+        <a href="index.html" style="color: #666; text-decoration: none; border-bottom: 1px dotted #666;">Retour à l'accueil</a>
+    </footer>
+
+</body>
+</html>

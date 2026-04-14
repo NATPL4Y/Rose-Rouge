@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact & Réservation | Rosé Rouge</title>
+    <meta charset="UTF-8">
+    
+    <style type="text/css">
+        /* --- SOCLE COMMUN --- */
+        body {
+            background-color: #0f0f0f;
+            color: #c5a059;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* --- EN-TÊTE --- */
+        header {
+            padding: 50px 0;
+            background-image: linear-gradient(to bottom, #1a0505, #0f0f0f);
+            border-bottom: 1px solid #c5a059;
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            letter-spacing: 10px;
+            font-weight: normal;
+            text-transform: uppercase;
+        }
+
+/* --- NAVIGATION UNIFIÉE --- */
+        nav {
+            margin-top: 30px;
+            padding: 20px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            /* C'est ici que la magie opère pour la cohérence : */
+            width: 90%; 
+            max-width: 1000px; /* Empêche que ce soit trop large sur grand écran */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            /* Espacement fixe et identique pour toutes les pages */
+            margin: 0 15px; 
+            font-size: 0.85em; /* Légèrement réduit pour être sûr que tout rentre sur une ligne */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s;
+            display: inline-block; /* Assure la stabilité des marges */
+        }
+
+        nav a:hover {
+            color: #c5a059;
+        }
+        
+        nav a.actif {
+            color: #c5a059;
+            border-bottom: 1px solid #c5a059;
+            padding-bottom: 5px;
+        }
+
+        /* --- CONTENU --- */
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            padding: 50px 0;
+        }
+
+        h2 {
+            font-size: 2em;
+            color: #fff;
+            margin-top: 40px;
+            margin-bottom: 30px;
+            font-weight: normal;
+            display: inline-block;
+            border-bottom: 2px solid #c5a059;
+            padding-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        /* --- INFO CONTACT --- */
+        .info-bloc {
+            margin-bottom: 50px;
+            border: 1px solid #333;
+            padding: 30px;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: #111;
+        }
+
+        .info-titre {
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        /* --- FORMULAIRE STYLE LUXE --- */
+        form {
+            width: 60%;
+            margin: 0 auto 50px auto;
+            text-align: left; /* Les étiquettes à gauche, c'est plus propre */
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            color: #c5a059;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Champs de saisie personnalisés */
+        input[type="text"], 
+        input[type="email"], 
+        textarea {
+            width: 100%;
+            padding: 15px;
+            background-color: #1a1a1a; /* Fond sombre */
+            border: 1px solid #333;
+            color: #fff; /* Texte blanc quand on écrit */
+            font-family: inherit;
+            margin-bottom: 25px;
+            box-sizing: border-box; /* Important pour les marges */
+            transition: border 0.3s;
+        }
+
+        /* Effet quand on clique dans le champ */
+        input:focus, textarea:focus {
+            border-color: #c5a059;
+            outline: none;
+        }
+
+        /* Bouton Envoyer */
+        .btn-envoyer {
+            background-color: transparent;
+            color: #c5a059;
+            border: 1px solid #c5a059;
+            padding: 15px 40px;
+            font-size: 1em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+        }
+
+        .btn-envoyer:hover {
+            background-color: #c5a059;
+            color: #000;
+        }
+
+        /* --- PIED DE PAGE --- */
+        footer {
+            margin-top: 80px;
+            background-color: #050505;
+            padding: 60px 0;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <H1>ROSÉ ROUGE</H1>
+        <div style="font-style:italic; color:#666; margin-top:10px;">Le Mourillon, Toulon</div>
+        <nav>
+            <A HREF="index.html">ACCUEIL</A>
+            <A HREF="philosophie.html">NOTRE MAISON</A>
+            <A HREF="carte.html">LA CARTE</A>
+            <A HREF="galerie.html">GALERIE</A>
+            <A HREF="contact.html" class="actif">NOUS TROUVER</A>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <H2>COORDONNÉES & HORAIRES</H2>
+        
+        <div class="info-bloc">
+            <div class="info-titre">ADRESSE</div>
+            <p>42 Boulevard du Mourillon<br>83000 Toulon, France</p>
+            
+            <div class="info-titre" style="margin-top:30px;">HORAIRES</div>
+            <p>Mardi - Samedi : 13h00 - 22h00<br>Dimanche : 11h00 - 17h00</p>
+            
+            <div class="info-titre" style="margin-top:30px;">TÉLÉPHONE</div>
+            <p>04 94 12 34 56</p>
+        </div>
+
+        <H2>NOUS ÉCRIRE</H2>
+        <P>Pour toute demande de réservation ou privatisation.</P>
+
+        <form action="mailto:contact@roserouge.fr" method="post" enctype="text/plain">
+            
+            <label for="nom">VOTRE NOM</label>
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom">
+
+            <label for="email">VOTRE EMAIL</label>
+            <input type="email" id="email" name="email" placeholder="Entrez votre email">
+
+            <label for="message">VOTRE MESSAGE</label>
+            <textarea id="message" name="message" rows="6" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+
+            <button type="submit" class="btn-envoyer">ENVOYER LA DEMANDE</button>
+        </form>
+
+        <H2>PLAN D'ACCÈS</H2>
+        <div style="margin-top: 30px;">
+            <iframe 
+                src="https://maps.google.com/maps?q=Le+Mourillon,+Toulon&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                width="100%" 
+                height="450" 
+                style="border:1px solid #c5a059;" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+
+    <footer>
+        <H3 style="color:#c5a059; border:none; margin:0;">ROSÉ ROUGE</H3>
+        <P style="font-size: 0.9em;">© 2024 Rosé Rouge - Tous droits réservés</P>
+        <br>
+        <a href="index.html" style="color: #666; text-decoration: none; border-bottom: 1px dotted #666;">Retour à l'accueil</a>
+    </footer>
+
+</body>
+</html>
